@@ -1,0 +1,3 @@
+# Optional. Large download (about 1 GB or more). The model itself downloads on first run.
+transformers>=4.40
+torch>=2.2

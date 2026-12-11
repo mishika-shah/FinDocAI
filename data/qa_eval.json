@@ -1,0 +1,72 @@
+[
+ {
+  "document": "Northwind_Q1_FY26.pdf",
+  "question": "What was the revenue growth?",
+  "evidence": "Revenue increased 12%"
+ },
+ {
+  "document": "Northwind_Q1_FY26.pdf",
+  "question": "How large is the order book?",
+  "evidence": "record 2,100 crore"
+ },
+ {
+  "document": "Northwind_Q1_FY26.pdf",
+  "question": "What happened to net debt?",
+  "evidence": "Net debt reduced to 310"
+ },
+ {
+  "document": "Northwind_Q1_FY26.pdf",
+  "question": "What does management expect next quarter?",
+  "evidence": "remain healthy in the next quarter"
+ },
+ {
+  "document": "Northwind_Q1_FY26.pdf",
+  "question": "How much capital expenditure is planned?",
+  "evidence": "planned at 180 crore"
+ },
+ {
+  "document": "Northwind_Q1_FY26.pdf",
+  "question": "Is the company meeting its loan covenants?",
+  "evidence": "compliance with all loan covenants"
+ },
+ {
+  "document": "Northwind_Q2_FY26.pdf",
+  "question": "Why did revenue fall?",
+  "evidence": "export orders slowed"
+ },
+ {
+  "document": "Northwind_Q2_FY26.pdf",
+  "question": "What is the new guidance for the full year?",
+  "evidence": "lowering our full-year revenue growth guidance"
+ },
+ {
+  "document": "Northwind_Q2_FY26.pdf",
+  "question": "What does management say about next quarter?",
+  "evidence": "cautious about the next quarter"
+ },
+ {
+  "document": "Northwind_Q2_FY26.pdf",
+  "question": "How much did net debt increase?",
+  "evidence": "Net debt increased to 455"
+ },
+ {
+  "document": "Northwind_Q2_FY26.pdf",
+  "question": "Are there any tax or legal issues?",
+  "evidence": "tax demand of 38 crore"
+ },
+ {
+  "document": "Northwind_Q2_FY26.pdf",
+  "question": "How dependent is the company on its largest customer?",
+  "evidence": "27% of revenue"
+ },
+ {
+  "document": "Northwind_Q2_FY26.pdf",
+  "question": "What happened to margins?",
+  "evidence": "margin contracted to 14.8%"
+ },
+ {
+  "document": "Northwind_Q2_FY26.pdf",
+  "question": "Was there a semiconductor shortage?",
+  "evidence": "semiconductor shortage delayed"
+ }
+]

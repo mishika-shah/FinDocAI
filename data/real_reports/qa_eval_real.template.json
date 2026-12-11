@@ -1,0 +1,12 @@
+[
+  {
+    "document": "YourCompany_Annual_Report_2024.pdf",
+    "question": "What was the revenue growth?",
+    "evidence": "exact phrase copied from the report, e.g. revenue increased by 12%"
+  },
+  {
+    "document": "YourCompany_Annual_Report_2024.pdf",
+    "question": "How did net debt change?",
+    "evidence": "exact phrase copied from the report"
+  }
+]

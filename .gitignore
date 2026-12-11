@@ -1,0 +1,11 @@
+.venv/
+storage/
+__pycache__/
+*.pyc
+evaluation_results/
+
+# real data and reports are downloaded by you (licences apply)
+data/real/
+data/real_reports/*.pdf
+data/real_reports/*.docx
+data/real_reports/qa_eval_real.json

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinDocAI</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2314213D'/%3E%3Cpath d='M4 3v10M8 6v7M12 4v9' stroke='%23FFD84D' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="rail">
+    <a class="brand" href="#overview">FinDocAI</a>
+    <p class="tagline">Read the filing. See the evidence.</p>
+    <nav id="nav" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#risks">Risk flags</a>
+      <a href="#ask">Ask the document</a>
+      <a href="#compare">Compare reports</a>
+      <a href="#lab">Model lab</a>
+    </nav>
+    <div class="library">
+      <h2>Documents</h2>
+      <ul id="docList"></ul>
+      <label class="button primary" for="fileInput">Upload documents</label>
+      <input id="fileInput" class="sr-only" type="file" multiple accept=".pdf,.txt,.md,.docx">
+    </div>
+    <div class="rail-foot">
+      <p id="engine">Connecting…</p>
+      <button id="themeBtn" class="link" type="button">Switch theme</button>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1"></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="drop" aria-hidden="true">Drop to analyse</div>
+  <script src="app.js"></script>
+</body>
+</html>
