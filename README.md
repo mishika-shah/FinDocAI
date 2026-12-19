@@ -45,7 +45,18 @@ Q2 is selected. Then:
 - **Compare reports**: net tone change of -156 from Q1 to Q2.
 - **Model lab**: accuracy, precision, recall, F1, confusion matrices and retrieval hit rate.
 
-Screenshots are in `docs/screenshots`. Figures change if you switch to FinBERT.
+Figures change if you switch to FinBERT.
+
+## Screenshots
+
+| Overview & Signal Tape | Risk Flags |
+|---|---|
+| ![Overview](docs/screenshots/1_overview.png) | ![Risk Flags](docs/screenshots/2_risk_flags.png) |
+
+| Evidence-Backed Q&A | Cross-Report Comparison |
+|---|---|
+| ![Ask the Document](docs/screenshots/3_ask.png) | ![Compare Reports](docs/screenshots/4_compare.png) |
+
 
 ## How it works
 
